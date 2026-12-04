@@ -1,0 +1,14 @@
+# LLM model weights (download separately)
+models/
+*.gguf
+
+# Runtime files
+temp_audio.wav
+objects_current_positions.json
+movement_history.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
